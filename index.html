@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+            line-height: 1.6;
+        }
+        
+        /* Стили для разделения задач */
+        section {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        
+        h2 {
+            margin-top: 0;
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        /* Задача 2: Скрытие элементов при фильтрации */
+        .hidden {
+            display: none !important;
+        }
+
+        /* Задача 3: Карточка товара */
+        .product-card {
+            border: 1px solid #eee;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            width: 200px;
+        }
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        /* Задача 4: Список задач */
+        #todo-list {
+            list-style: none;
+            padding: 0;
+        }
+        #todo-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        button {
+            cursor: pointer;
+            padding: 5px 10px;
+        }
+        input[type="text"] {
+            padding: 5px;
+            width: 70%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Задания по JavaScript</h1>
+
+    <!-- ЗАДАЧА 1: Счетчик кликов -->
+    <section>
+        <h2>1. Счетчик кликов</h2>
+        <p>Счетчик: <span id="counter">0</span></p>
+        <button id="click-btn">Нажми меня</button>
+    </section>
+
+    <!-- ЗАДАЧА 2: Фильтрация списка -->
+    <section>
+        <h2>2. Фильтрация фруктов</h2>
+        <input type="text" id="filter" placeholder="Поиск фрукта...">
+        <ul id="fruit-list">
+            <li>Яблоко</li>
+            <li>Банан</li>
+            <li>Апельсин</li>
+            <li>Груша</li>
+            <li>Киви</li>
+            <li>Манго</li>
+        </ul>
+    </section>
+
+    <!-- ЗАДАЧА 3: Динамическая карточка -->
+    <section>
+        <h2>3. Карточка товара</h2>
+        <div id="products"></div>
+    </section>
+
+    <!-- ЗАДАЧА 4: Список задач (To-Do) -->
+    <section>
+        <h2>4. Список задач</h2>
+        <input type="text" id="todo-input" placeholder="Введите новую задачу">
+        <button id="add-todo-btn">Добавить</button>
+        <ul id="todo-list"></ul>
+    </section>
+
+    <!-- Подключение внешнего JS файла -->
+    <script src="script.js"></script>
+</body>
+</html>
